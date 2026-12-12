@@ -6,3 +6,12 @@ export async function GET() {
     waktu: new Date().toLocaleTimeString("id-ID"),
   });
 }
+
+export async function POST(request: Request) {
+  const body = await request.json();
+  const nama = body.nama || "Teman";
+
+  return NextResponse.json({
+    balasan: `Halo ${nama}, data kamu sudah diterima oleh backend!`,
+  });
+}

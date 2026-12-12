@@ -1,4 +1,5 @@
 import HaloApi from "../components/HaloApi";
+import FormSapaan from "../components/FormSapaan";
 
 export default function AboutPage() {
   return (
@@ -13,6 +14,7 @@ export default function AboutPage() {
       </p>
 
       <HaloApi />
+      <FormSapaan />
     </div>
   );
 }
