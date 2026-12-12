@@ -1,3 +1,5 @@
+import HaloApi from "../components/HaloApi";
+
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-4">
@@ -9,6 +11,8 @@ export default function AboutPage() {
         Next.js otomatis membuat rute <strong>/about</strong> hanya dari nama folder
         tanpa perlu konfigurasi React Router.
       </p>
+
+      <HaloApi />
     </div>
   );
 }
